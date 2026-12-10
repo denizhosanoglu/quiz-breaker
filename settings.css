@@ -1,0 +1,19 @@
+:root {color-scheme:dark;font-family:Inter,"Segoe UI",system-ui,sans-serif;background:#111312;color:#f0f2ed}
+* {box-sizing:border-box}
+body {margin:0}
+main {width:min(500px,calc(100% - 40px));margin:clamp(36px,11vh,100px) auto 40px}
+header {display:flex;align-items:center;gap:10px;font-size:19px;font-weight:650;letter-spacing:-.045em}
+section {margin:32px 0 0;border-top:1px solid #353935;padding:29px 0}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(32px,5vw,46px);line-height:1.1;letter-spacing:-.055em;font-weight:610}
+p {max-width:47ch;color:#b1b9b2;font-size:15px;line-height:1.55;margin-top:10px}
+.keyboard {display:flex;align-items:center;gap:10px;margin-top:22px}
+.keyboard span {color:#899088;font-size:15px}
+kbd {border-radius:8px;border:1px solid #484e47;border-bottom:3px solid #3a4039;padding:9px 13px;background:#252925;color:#f1f5ef;font:600 16px/1.4 "IBM Plex Mono",Consolas,monospace}
+aside {border:1px solid #343934;border-radius:12px;background:#1a1d1a;padding:19px 21px}
+h2 {font-size:14px;font-weight:570;color:#d6ddd5}
+.address {margin-top:8px;font:18px/1.5 "IBM Plex Mono",Consolas,monospace;letter-spacing:-.025em;overflow-wrap:anywhere}
+.address span {color:#90998f} code {font:inherit;color:#cded9f}
+aside p {font-size:13px;margin-top:8px}
+footer {margin-top:20px}a {color:#c8cec8;text-underline-offset:4px;font-size:14px}
+a:hover {color:white}a:focus-visible {outline:2px solid #cded9f;outline-offset:5px}
